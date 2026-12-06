@@ -22,6 +22,9 @@
     <key>RunAtLoad</key>
     <true/>
 
+    <key>StartOnMount</key>
+    <true/>
+
     <key>StandardOutPath</key>
     <string>/Users/sarakim/Library/Logs/sheetmusic.log</string>
     <key>StandardErrorPath</key>
