@@ -114,6 +114,7 @@ THUMBNAIL_URLS = { # "<ame_id>": "<image url>",
     "1475449": "https://s3.amazonaws.com/halleonard-pagepreviews/UG_96f9cbb8001d4271.png",  # Crowd Surf Off A Cliff (instrumental)
     "1476870": "https://s3.amazonaws.com/halleonard-pagepreviews/UG_afccdb30001d488d.png",  # Crowd Surf Off A Cliff
     "1491737": "https://s3.amazonaws.com/halleonard-pagepreviews/UG_247b4f20001d8770.png",  # Brothers on a Hotel Bed (instrumental)
+    "1768450": "https://s3.amazonaws.com/halleonard-pagepreviews/UG_1564f5090021cfb3.png",  # Golden Porsche
 }
 
 @st.cache_data(ttl=60 * 60 * 24, show_spinner=False)  # re-check covers at most once a day
@@ -230,6 +231,7 @@ AME_ID_INFO = {
     "1475449": {"Title": "Crowd Surf Off A Cliff (instrumental)", "Artist": "Emily Haines & The Soft Skeleton", "Date Published": "2026-06-14"},
     "1476870": {"Title": "Crowd Surf Off A Cliff", "Artist": "Emily Haines & The Soft Skeleton", "Date Published": "2026-06-16"},
     "1491737": {"Title": "Brothers on a Hotel Bed", "Artist": "Death Cab for Cutie", "Date Published": "2026-07-04"},
+    "1768450": {"Title": "Golden Porsche", "Artist": "Mogwai", "Date Published": "2026-12-10"},
 }
 
 
