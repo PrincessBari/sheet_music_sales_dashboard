@@ -232,6 +232,7 @@ AME_ID_INFO = {
     "1476870": {"Title": "Crowd Surf Off A Cliff", "Artist": "Emily Haines & The Soft Skeleton", "Date Published": "2026-06-16"},
     "1491737": {"Title": "Brothers on a Hotel Bed", "Artist": "Death Cab for Cutie", "Date Published": "2026-07-04"},
     "1768450": {"Title": "Golden Porsche", "Artist": "Mogwai", "Date Published": "2026-12-10"},
+    "1549008": {"Title": "Rabbit in Your Headlights", "Artist": "Unkle", "Date Published": "2026-08-31"}
 }
 
 
